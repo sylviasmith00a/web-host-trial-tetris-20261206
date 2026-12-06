@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, user-scalable=no">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="theme-color" content="#111318">
+  <title>Tetris Host Trial</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header class="header">
+      <h1>Tetris Host Trial</h1>
+      <p class="note">This is a disposable static-hosting test. The page is public.</p>
+    </header>
+
+    <section class="board-wrap">
+      <canvas id="board" width="240" height="480" aria-label="Tetris board"></canvas>
+      <aside class="sidebar">
+        <div class="stat">
+          <span class="label">Score</span>
+          <strong id="score">0</strong>
+        </div>
+        <div class="stat">
+          <span class="label">Lines</span>
+          <strong id="lines">0</strong>
+        </div>
+        <div class="stat">
+          <span class="label">Level</span>
+          <strong id="level">1</strong>
+        </div>
+        <div class="next">
+          <span class="label">Next</span>
+          <canvas id="next" width="96" height="96" aria-label="Next piece"></canvas>
+        </div>
+        <p id="status" class="status">Tap or press a key to start</p>
+      </aside>
+    </section>
+
+    <section class="controls" aria-label="Touch controls">
+      <button type="button" data-action="left" aria-label="Move left">◀</button>
+      <button type="button" data-action="down" aria-label="Soft drop">▼</button>
+      <button type="button" data-action="right" aria-label="Move right">▶</button>
+      <button type="button" data-action="rotate" aria-label="Rotate">⟳</button>
+      <button type="button" data-action="drop" class="wide" aria-label="Hard drop">Drop</button>
+      <button type="button" data-action="pause" class="wide" aria-label="Pause or resume">Pause</button>
+    </section>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
